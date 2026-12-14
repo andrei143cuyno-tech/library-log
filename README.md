@@ -98,3 +98,19 @@ BSIT Student
 ## Project Purpose
 
 This project was developed as an academic requirement to demonstrate web development, database management, and CRUD operations using the Laravel framework.
+## Screenshots
+
+### 1. Books Page
+![Books Page](screenshots/books.png)
+
+### 2. Add Book Page
+![Add Book Page](screenshots/add-book.png)
+
+### 3. Borrow a Book Page
+![Borrow a Book Page](screenshots/borrow-book.png)
+
+### 4. Borrowing Log
+![Borrowing Log](screenshots/borrowing-log.png)
+
+### 5. Book Details Page
+![Book Details](screenshots/book-details.png)
